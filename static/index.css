@@ -1,0 +1,151 @@
+#parede-direita-1 {
+  border: solid 2px black;
+  left: 45%;
+  top: 10%;
+  width: 8px;
+  height: 60px;
+  position: absolute;
+  background-color: #333;
+}
+
+#parede-direita-2 {
+  border: solid 2px black;
+  left: 45%;
+  top: 42.5%;
+  width: 8px;
+  height: 60px;
+  position: absolute;
+  background-color: #333;
+}
+
+#parede-direita-3 {
+  border: solid 2px black;
+  left: 45%;
+  top: 75%;
+  width: 8px;
+  height: 60px;
+  position: absolute;
+  background-color: #333;
+}
+
+#parede-esquerda-1 {
+  border: solid 2px black;
+  left: 52%;
+  top: 10%;
+  width: 8px;
+  height: 60px;
+  position: absolute;
+  background-color: #333;
+}
+
+#parede-esquerda-2 {
+  border: solid 2px black;
+  left: 52%;
+  top: 42.5%;
+  width: 8px;
+  height: 60px;
+  position: absolute;
+  background-color: #333;
+}
+
+#parede-esquerda-3 {
+  border: solid 2px black;
+  left: 52%;
+  top: 75%;
+  width: 8px;
+  height: 60px;
+  position: absolute;
+  background-color: #333;
+}
+
+body {
+  background-color: beige;
+}
+#quadra {
+  position: relative;
+  left: 10.5%;
+  width: 89%;
+  height: 96vh;
+  background-color: grey;
+  border: 2px solid black;
+  overflow: hidden;
+}
+
+#bola {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 40px;
+  height: 40px;
+  background-color: aqua;
+  border-radius: 50%;
+}
+
+#jogador1 {
+  position: absolute;
+  width: 20px;
+  height: 60px;
+  background-color: green;
+}
+
+#jogador2 {
+  position: absolute;
+  width: 20px;
+  height: 60px;
+  background-color: red;
+}
+
+#placar {
+  position: absolute;
+  top: 20px;
+  left: 5px;
+  background-color: beige;
+  padding: 5px;
+  border-radius: 8px;
+  text-align: center;
+  width: 150px;
+  top: 30%;
+}
+
+#pontos {
+  display: flex;
+  flex-direction: column;
+  margin-top: 10px;
+}
+
+#tempo {
+  font-size: 26px;
+  color: darkred;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+#botoes {
+  position: absolute;
+  top: 40%;
+  left: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background-color: beige;
+  padding: 5px;
+  border-radius: 8px;
+}
+
+#botoes button {
+  width: 150px;
+  padding: 8px 12px;
+  font-size: 14px;
+  font-weight: bold;
+  background-color: #444;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+#botoes button:hover {
+  background-color: #666;
+}
